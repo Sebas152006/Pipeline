@@ -1,0 +1,4 @@
+Total de ventas: $256.50
+Transacciones totales: 7
+Ciudad líder: Cali
+Categoría líder: Hogar
